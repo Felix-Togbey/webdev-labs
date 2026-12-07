@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Cookie jars used for testing
+jar
+jar.txt
+admin
+admin.txt
